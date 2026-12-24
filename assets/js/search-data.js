@@ -41,6 +41,9 @@ ninja.data = [{
           section: "News",},{id: "news-preprint-we-released-our-latest-preprint-reliable-estimation-of-differential-privacy-under-selection-bias-on-arxiv-in-this-work-we-identify-and-fix-a-selection-bias-found-in-standard-privacy-auditing-protocols-read-the-full-paper-here",
           title: '[Preprint]: We released our latest preprint, Reliable Estimation of Differential Privacy under Selection...',
           description: "",
+          section: "News",},{id: "news-paper-our-paper-reliable-estimation-of-differential-privacy-under-selection-bias-has-been-accepted-at-satml-2027-it-s-available-here-see-you-in-reykjavik",
+          title: '[Paper]: Our paper, Reliable Estimation of Differential Privacy under Selection Bias, has been...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
